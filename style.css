@@ -59,3 +59,12 @@ footer{height:40px}
 @media (prefers-reduced-motion: no-preference) {
   #boot h1 span { animation: terminal-blink 1s step-end infinite }
 }
+
+#recommendations article{font-size:.86em}
+#recommendations h2{font-size:clamp(28px,3vw,48px)}
+#recommendations .rec-intro{margin:.5em 0}
+.recommendation{border-top:1px solid var(--line);padding:.45em 0}
+.recommendation a{padding:0}
+.recommendation small{color:#b4d7c3;letter-spacing:0}
+.recommendation p{margin:.35em 0}
+@media(max-width:850px){nav{gap:1.4vw}#recommendations article{font-size:clamp(12px,3.2vw,15px)}}
